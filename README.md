@@ -280,6 +280,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/bhargav0628/leetcode/tree/master/0002-add-two-numbers) |
+| [0206-reverse-linked-list](https://github.com/bhargav0628/leetcode/tree/master/0206-reverse-linked-list) |
 | [2094-finding-3-digit-even-numbers](https://github.com/bhargav0628/leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 ## Enumeration
 |  |
@@ -356,6 +357,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/bhargav0628/leetcode/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/bhargav0628/leetcode/tree/master/0141-linked-list-cycle) |
+| [0206-reverse-linked-list](https://github.com/bhargav0628/leetcode/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/bhargav0628/leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/bhargav0628/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Floyd's Cycle Finding Algorithm
