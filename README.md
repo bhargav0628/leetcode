@@ -113,6 +113,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/bhargav0628/leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/bhargav0628/leetcode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/bhargav0628/leetcode/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/bhargav0628/leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -120,6 +121,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/bhargav0628/leetcode/tree/master/0049-group-anagrams) |
+| [0148-sort-list](https://github.com/bhargav0628/leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/bhargav0628/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/bhargav0628/leetcode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/bhargav0628/leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -161,6 +163,7 @@
 | [0042-trapping-rain-water](https://github.com/bhargav0628/leetcode/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/bhargav0628/leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/bhargav0628/leetcode/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/bhargav0628/leetcode/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhargav0628/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/bhargav0628/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/bhargav0628/leetcode/tree/master/0283-move-zeroes) |
@@ -359,6 +362,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/bhargav0628/leetcode/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/bhargav0628/leetcode/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/bhargav0628/leetcode/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/bhargav0628/leetcode/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/bhargav0628/leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0707-design-linked-list](https://github.com/bhargav0628/leetcode/tree/master/0707-design-linked-list) |
@@ -372,4 +376,8 @@
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/bhargav0628/leetcode/tree/master/0707-design-linked-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/bhargav0628/leetcode/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
